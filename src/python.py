@@ -7,6 +7,8 @@ import matplotlib.pyplot as plt
 import datetime
 from PIL import Image
 
+import utils.transport
+import utils.session
 st.title('Proyecto Visualización de Datos')
 path=("https://raw.githubusercontent.com/Ashtin18/Visualizacion_de_Datos/main/data/VentasTienda.csv")
 
